@@ -19,8 +19,8 @@
 
 - 💬 Ask me about **Django (Backend) and React (Frontend) development**
 
-- 📫 How to reach me: **johnmariorestrepo890@gmail.com**
-
+- 📫 How to reach me: [**johnmariorestrepo890@gmail.com**](mailto:johnmariorestrepo890@gmail.com)
+  
 ---
 
 ### ⚙️ &nbsp;GitHub Analytics
