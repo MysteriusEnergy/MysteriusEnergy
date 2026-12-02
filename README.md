@@ -1,30 +1,35 @@
+
 <h1 align="center">
   Hi, I'm John Mario
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="25">
 </h1>
 
-<h3 align="center">
-  Full Stack Developer from Colombia 🇨🇴 | Building web applications from backend to deployment 🚀
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Backend+%26+Frontend+Development;Cloud+%26+IT+Infrastructure;Automation+%26+AI+Integration" alt="Typing SVG" />
+</p>
 
+<p align="center">
+  Full Stack Developer from Colombia 🇨🇴
+  <br>
+  Building solutions from backend to deployment.
+</p>
 
-<a target="_blank" align="center">
-  <img align="right" top="500" height="300" width="400" alt="GIF" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif">
-</a>
-
-- 💻 I’m a Full Stack Developer focused on building modern, scalable web applications.</a>
-
-- 🔭 I’ve worked on real-world projects using Python, Django, JavaScript, React, MySQL and REST APIs, including an access control solution for <a href="https://ciat.cgiar.org/" target="_blank">CIAT (International Center for Tropical Agriculture)</a>.
-
-- 🚀 My experience also includes Linux/Windows servers, Docker, IIS, Payara, VPS deployments and database management.
-
-- 🌱 I’m currently strengthening my skills in TypeScript, Node.js, Next.js, Cloud Architecture and DevOps practices.
-
-- 🤖 I’m exploring AI integration in web applications, including LLM APIs, RAG architectures and AI-powered features.
-
-- 🛠️ I enjoy working across the stack — from designing REST APIs and backend services to building responsive frontend interfaces and deploying applications.
-
-- 📫 Reach me at: johnmariorestrepo890@gmail.com
-  
 ---
 
+### 👨‍💻 About Me
+
+- 💻 Full Stack Developer focused on building modern, scalable and maintainable applications.
+
+- 🔭 I've worked on real-world projects using Python, Django, JavaScript, React, MySQL and REST APIs, including an access control solution for [CIAT](https://ciat.cgiar.org/).
+
+- ⚙️ Experienced in Linux, Windows Server, Docker, IIS, Payara, VPS deployments and database management.
+
+- 🌱 Currently strengthening my skills in TypeScript, Node.js, Next.js, Cloud Architecture and DevOps.
+
+- 🤖 Exploring AI integration, LLM APIs, RAG architectures and intelligent automation.
+
+- 🛠️ Passionate about solving technical problems, automating processes and building end-to-end software solutions.
+
+- 📫 Reach me at: [johnmariorestrepo890@gmail.com](mailto:johnmariorestrepo890@gmail.com)
+
+---
